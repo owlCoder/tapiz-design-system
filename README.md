@@ -389,6 +389,4 @@ See [FRAMEWORK_BOUNDARY.md](./FRAMEWORK_BOUNDARY.md) for the exact package-vs-ap
 
 ## License
 
-This package is released under the `MIT` license.
-
-Attribution is retained as `Tapiz UI` in the package metadata and license file.
+[Apache-2.0](LICENSE). Originally created by Danijel Jovanović, [Stative Software Solutions](https://stative.nl). If you distribute this work, or a work based on it, keep the [NOTICE](NOTICE) file.

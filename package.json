@@ -2,7 +2,7 @@
   "name": "@tapizlabs/ui",
   "version": "3.1.0",
   "description": "Centralized design system, theming foundation, and reusable React UI components for the Tapiz platform.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "type": "module",
   "types": "./dist/index.d.ts",
   "author": "Tapiz UI",
@@ -45,6 +45,7 @@
     "./fonts.css": "./fonts.css"
   },
   "files": [
+    "NOTICE",
     "dist",
     "theme.css",
     "tailwind-theme.css",
